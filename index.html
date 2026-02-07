@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page_title">GloW — Идеальные живые обои для твоего рабочего стола</title>
+    <meta name="description" content="Минималистичное приложение для просмотра и установки живых обоев в Windows.">
+    <link rel="icon" type="image/x-icon" href="GloW.ico">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-glow"></div>
+    <div class="glass-container">
+        <nav>
+            <div class="logo">
+                <img src="GloW.ico" alt="GloW Logo" width="40">
+                <span>GloW</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" data-i18n="nav_features">Функции</a>
+                <a href="https://t.me/PyWallpap" target="_blank" data-i18n="nav_community">Сообщество</a>
+                <select id="language-selector" class="lang-select">
+                    <option value="ru">RU</option>
+                    <option value="en">EN</option>
+                    <option value="zh">ZH</option>
+                </select>
+                <a href="#download" class="btn-primary" data-i18n="nav_download">Скачать</a>
+            </div>
+        </nav>
+
+        <main>
+            <section class="hero">
+                <h1 data-i18n="hero_title">Оживи свой рабочий стол</h1>
+                <p data-i18n="hero_subtitle">GloW — это современный плеер живых обоев с поддержкой видео, эффектов и
+                    глубокой кастомизацией. Легкий, быстрый и невероятно красивый.</p>
+                <div class="hero-btns">
+                    <a href="downloads/GloW_Setup.exe" class="btn-download" download id="download">
+                        <span class="material-icons-round icon">download</span>
+                        <span data-i18n="btn_download_now">Скачать GloW</span>
+                    </a>
+                </div>
+            </section>
+
+            <section id="features" class="features">
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-icons-round">movie</span></div>
+                    <h3 data-i18n="feature_1_title">Живые оборы</h3>
+                    <p data-i18n="feature_1_desc">Поддержка видео в форматах MP4, WebM и AVI. Наслаждайтесь плавным
+                        воспроизведением прямо на рабочем столе.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-icons-round">auto_awesome</span></div>
+                    <h3 data-i18n="feature_2_title">Магия частиц</h3>
+                    <p data-i18n="feature_2_desc">Уникальные визуальные эффекты: матрица, падающие звезды, снег и многое
+                        другое.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-icons-round">palette</span></div>
+                    <h3 data-i18n="feature_3_title">Fluent Design</h3>
+                    <p data-i18n="feature_3_desc">Интерфейс, спроектированный с учетом гайдлайнов Microsoft. Стекло и
+                        блюр как в Windows 11.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-icons-round">speed</span></div>
+                    <h3 data-i18n="feature_4_title">Производительность</h3>
+                    <p data-i18n="feature_4_desc">Оптимизировано для минимального потребления ресурсов CPU и GPU.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-icons-round">language</span></div>
+                    <h3 data-i18n="feature_5_title">Мультиязычность</h3>
+                    <p data-i18n="feature_5_desc">Полная поддержка более чем 10 языков, включая русский, английский,
+                        китайский, польский и французский.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><span class="material-icons-round">settings</span></div>
+                    <h3 data-i18n="feature_6_title">Гибкая настройка</h3>
+                    <p data-i18n="feature_6_desc">Управляйте кэшем, выбирайте папки для обоев и настраивайте автозапуск
+                        всего в пару кликов.</p>
+                </div>
+            </section>
+
+
+            <section class="steps-section">
+                <h2 data-i18n="steps_title">Как это работает?</h2>
+                <div class="steps-container">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <h4 data-i18n="step_1_title">Скачайте</h4>
+                        <p data-i18n="step_1_desc">Загрузите и установите GloW с нашего сайта. Это бесплатно и
+                            безопасно.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <h4 data-i18n="step_2_title">Выберите</h4>
+                        <p data-i18n="step_2_desc">Добавьте свои любимые видео или изображения в папку wallpapers.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <h4 data-i18n="step_3_title">Наслаждайтесь</h4>
+                        <p data-i18n="step_3_desc">Примените эффекты и наслаждайтесь обновленным видом вашего рабочего
+                            стола.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="specs-section">
+                <h2 data-i18n="specs_title">Системные требования</h2>
+                <div class="specs-container">
+                    <div class="spec-card">
+                        <h3 data-i18n="specs_min">Минимальные</h3>
+                        <ul>
+                            <li><b>OS</b> <span>Windows 10/11</span></li>
+                            <li><b>CPU</b> <span>1.6 GHz Dual Core</span></li>
+                            <li><b>RAM</b> <span>500 MB</span></li>
+                            <li><b>GPU</b> <span>Intel HD Graphics 4000</span></li>
+                        </ul>
+                    </div>
+                    <div class="spec-card highlight">
+                        <h3 data-i18n="specs_rec">Рекомендуемые</h3>
+                        <ul>
+                            <li><b>OS</b> <span>Windows 10/11</span></li>
+                            <li><b>CPU</b> <span>2.0 GHz Quad Core</span></li>
+                            <li><b>RAM</b> <span>1 GB</span></li>
+                            <li><b>GPU</b> <span>NVIDIA GeForce GTX 1050+</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <h2 data-i18n="why_glow">Почему выбирают GloW?</h2>
+                <div class="about-grid">
+                    <div class="about-item">
+                        <h4 data-i18n="reason_1_title">Простота</h4>
+                        <p data-i18n="reason_1_desc">Просто выберите файл, и GloW сделает все остальное.</p>
+                    </div>
+                    <div class="about-item">
+                        <h4 data-i18n="reason_2_title">Чистый код</h4>
+                        <p data-i18n="reason_2_desc">Написано на Python с использованием PyQt6.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="voting-section" id="voting">
+                <div class="voting-container">
+                    <h2 data-i18n="voting_title">Голосование сообщества</h2>
+                    <p data-i18n="voting_desc">Какую функцию добавить следующей?</p>
+                    <div class="voting-options" id="voting-options">
+                        <!-- Options will be loaded dynamically -->
+                    </div>
+                    <p class="voting-total"><span id="total-votes">0</span> <span
+                            data-i18n="voting_total">голосов</span></p>
+                </div>
+            </section>
+
+            <section class="community-section">
+                <div class="community-card">
+                    <h2 data-i18n="community_title">Присоединяйтесь к сообществу</h2>
+                    <p data-i18n="community_desc">Следите за обновлениями, предлагайте идеи и делитесь своими обоями.
+                    </p>
+                    <a href="https://t.me/PyWallpap" target="_blank" class="btn-community">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram"
+                            width="24">
+                        <span data-i18n="community_btn">Перейти в Telegram</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    GloW
+                    <a href="https://t.me/PyWallpap" target="_blank" class="footer-social">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram"
+                            width="20">
+                    </a>
+                </div>
+                <div class="footer-links" style="display: flex; gap: 20px; align-items: center;">
+                    <a href="privacy.html" style="color: white; text-decoration: none; opacity: 0.7; font-size: 0.9rem;"
+                        data-i18n="footer_privacy">Политика конфиденциальности</a>
+                    <p style="margin: 0;">&copy; 2026 GloW Team. <span data-i18n="footer_rights">Дизайн будущего,
+                            доступный сегодня.</span></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Admin Panel Modal -->
+    <div class="admin-overlay" id="admin-overlay">
+        <div class="admin-panel" id="admin-panel">
+            <!-- Login View -->
+            <div id="admin-login">
+                <h3>🔐 Админ-панель</h3>
+                <p>Введите пароль для доступа</p>
+                <p class="admin-error" id="admin-error">Неверный пароль</p>
+                <input type="password" class="admin-input" id="admin-password" placeholder="Пароль...">
+                <button class="admin-btn" id="admin-login-btn">Войти</button>
+                <button class="admin-btn secondary" id="admin-cancel-btn">Отмена</button>
+            </div>
+            <!-- Settings View (hidden by default) -->
+            <div id="admin-settings" style="display: none;">
+                <h3>⚙️ Настройки опроса</h3>
+                <p class="admin-success" id="admin-success">Изменения сохранены!</p>
+                <div class="admin-form-group">
+                    <label>Вопрос опроса</label>
+                    <input type="text" class="admin-input" id="poll-question" placeholder="Какую функцию добавить?">
+                </div>
+                <div class="admin-form-group">
+                    <label>Варианты (каждый с новой строки)</label>
+                    <textarea class="admin-input" id="poll-options" rows="5"
+                        placeholder="Вариант 1&#10;Вариант 2&#10;Вариант 3"></textarea>
+                </div>
+                <button class="admin-btn" id="admin-save-btn">💾 Сохранить</button>
+                <button class="admin-btn danger" id="admin-reset-btn">🗑️ Сбросить голоса</button>
+                <button class="admin-btn secondary" id="admin-logout-btn">Выйти</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
